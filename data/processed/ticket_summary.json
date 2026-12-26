@@ -1,0 +1,16 @@
+{
+    "ticket_customers": 562094,
+    "total_tickets": 822970,
+    "mean_tickets_per_customer": 1.4641145431191225,
+    "most_common_ticket_category": "Billing",
+    "ticket_category_counts": {
+        "Network": 246566,
+        "Other": 99350,
+        "Technical": 197526,
+        "Billing": 279528
+    },
+    "mean_resolution_hours": 16.833404133806745,
+    "mean_ticket_sentiment": 0.024705335552935803,
+    "sentiment_observations": 822970,
+    "resolution_observations": 822970
+}

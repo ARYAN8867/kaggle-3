@@ -1,0 +1,27 @@
+{
+    "model": "CatBoost",
+    "validation_auc": 0.7239711890424552,
+    "best_iteration": 510,
+    "features": [
+        "age",
+        "gender",
+        "region",
+        "senior_citizen",
+        "partner",
+        "dependents",
+        "plan",
+        "contract",
+        "paperless_billing",
+        "payment_method",
+        "monthly_charges",
+        "internet_service",
+        "tech_support",
+        "streaming_addon",
+        "device_protection",
+        "late_payments",
+        "data_usage_gb",
+        "signup_channel",
+        "num_tickets",
+        "avg_ticket_sentiment"
+    ]
+}

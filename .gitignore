@@ -1,0 +1,35 @@
+﻿# Raw competition datasets
+customers.csv
+test_customers.csv
+tickets.json
+billing.xlsx
+model_predictions.csv
+questions*.csv
+sample_submission*.csv
+starter_notebook*.ipynb
+
+# Large processed datasets
+data/processed/customers_cleaned.csv
+data/processed/ticket_customer_features.csv
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.log
+*.tmp
